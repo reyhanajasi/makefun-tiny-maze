@@ -5,6 +5,6 @@ _,*a=open(f).read().split()
 while a:
  r,w=map(int,a[:2]);w+=1;g='#'.join(a[2:2+r])+'#'*w;a=a[2+r:];v={g.find('S'):0};q=[*v]
  for x in q:
-  for d in-1,1,-w,w:
+  for d in-1,1,w,-w:
    if(n:=x+d)not in v!=g[n]>'#':v[n]=-~v[x];q+=n,
  print(v.get(g.find('E'),-1),file=o)
